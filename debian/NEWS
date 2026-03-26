@@ -1,0 +1,24 @@
+dcmtk (3.6.1~20150924-1) unstable; urgency=medium 
+
+  With this new snapshot upstream removed the  wwwapps tools and 
+  perl scripts that were developed for the CAR 1996 modality showcase, and 
+  that are largely unused and unsupported. 
+
+ -- Gert Wollny <gw.fossdev@gmail.com>  Tue, 01 Dec 2015 02:46:03 +0100
+
+dcmtk (3.6.1~20150629-2) unstable; urgency=medium
+
+  Version 3.6.1 has compatible change of the index.dat format that is not
+  backward compatible, and the current dcmtk is trashing the memory (one
+  byte of) when using dcmqrscp.  All files in
+  
+    /var/lib/dcmtk/*/index.dat
+  
+  that are create with version 3.6.0 or before will be corrupted and
+  users need to reconstruct the db.
+  
+  The interested user might like to inspect the upstream commit
+  
+    http://git.dcmtk.org/web?p=dcmtk.git;a=commitdiff;h=c8423ab1fcf0273061462697b8eca56f894984c7
+
+ -- Andreas Tille <tille@debian.org>  Thu, 08 Oct 2015 13:06:03 +0200
